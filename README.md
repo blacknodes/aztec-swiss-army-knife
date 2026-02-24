@@ -1,6 +1,6 @@
 # Aztec Swiss Army Knife
 
-A community toolkit for Aztec node operators. Covers prover reward claiming, activity and proof analysis, sequencer gas reporting, and a JSON-RPC fee-floor proxy for better transaction reliability.
+A community toolkit for Aztec node operators. Covers prover reward claiming, activity and proof analysis, sequencer gas reporting, and a JSON-RPC fee-floor proxy for better transaction reliability. For detailed usage of every script, see [`docs/guide.md`](docs/guide.md).
 
 Made by **Shubham | BlackNodes**
 
