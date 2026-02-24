@@ -1,0 +1,17 @@
+{
+  "name": "aztec-swiss-army-knife",
+  "version": "0.1.0",
+  "description": "Community operator scripts for Aztec prover and sequencer workflows",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "prover:claim": "node scripts/prover/claim_rewards.js",
+    "prover:activity": "node scripts/prover/check_activity.js",
+    "prover:count": "node scripts/prover/count_proofs.js",
+    "sequencer:gas": "node scripts/sequencer/sequencer_gas_spent.js"
+  },
+  "dependencies": {
+    "ethers": "^6.15.0"
+  }
+}

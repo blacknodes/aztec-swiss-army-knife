@@ -1,0 +1,2 @@
+# No third-party Python dependencies required.
+# eth_fee_floor_proxy.py uses only Python standard library modules.
